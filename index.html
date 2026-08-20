@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axiología · Ética en la Psicología</title>
+<style>
+:root{--g:#174b39;--g2:#236b50;--p:#eef6f2;--bg:#f4f7f5;--ink:#18221e;--muted:#667085;--line:#d9e2de;--gold:#d5ad54;--ok:#157347;--bad:#a23b32}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+button,input,textarea,select{font:inherit}.top{position:sticky;top:0;z-index:30;background:rgba(23,75,57,.98);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.topin{max-width:1240px;margin:auto;padding:12px 18px;display:flex;gap:14px;align-items:center}.brand{min-width:285px;display:flex;gap:11px;align-items:center}
+.psi{width:44px;height:44px;border-radius:13px;background:#fff;color:var(--g);display:grid;place-items:center;font-size:23px;font-weight:900}.brand b{display:block}.brand small{opacity:.75}
+.prog{flex:1}.progmeta{font-size:11px;display:flex;justify-content:space-between;margin-bottom:5px}.bar{height:8px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#efd58d,var(--gold));transition:.3s}
+.chip{white-space:nowrap;background:rgba(255,255,255,.1);padding:8px 10px;border-radius:999px;font-size:12px}
+.layout{max-width:1240px;margin:auto;padding:18px 18px 90px;display:grid;grid-template-columns:265px 1fr;gap:18px}.side{position:sticky;top:85px;align-self:start;background:#fff;border:1px solid var(--line);border-radius:17px;padding:11px;box-shadow:0 10px 30px rgba(20,70,52,.08);max-height:calc(100vh - 105px);overflow:auto}
+.navtitle{text-transform:uppercase;font-size:10px;letter-spacing:.09em;color:var(--muted);font-weight:900;padding:8px}.nav{width:100%;border:0;background:transparent;text-align:left;padding:10px;border-radius:10px;font-size:12px;font-weight:750;color:#34423b;display:flex;gap:8px;margin:2px 0}.nav:hover{background:#f1f6f3}.nav.active{background:var(--g);color:#fff}.dot{min-width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#edf2ef;font-size:10px}.nav.active .dot{color:var(--g)}.nav.done .dot{background:var(--ok);color:#fff}
+.sidefoot{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;display:grid;gap:6px}.main{min-width:0}.section{display:none}.section.active{display:block}
+.hero{border-radius:23px;padding:35px;background:linear-gradient(135deg,#103a2c,#226b50 75%,#348064);color:#fff;box-shadow:0 16px 40px rgba(17,66,48,.15)}.kicker{display:inline-block;background:rgba(255,255,255,.1);padding:7px 10px;border-radius:999px;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:42px;line-height:1.03;margin:17px 0 10px;max-width:780px}.hero p{max-width:820px;font-size:16px;line-height:1.65;color:#e8f1ed}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:22px}.stat{padding:12px;border:1px solid rgba(255,255,255,.16);border-radius:13px;background:rgba(255,255,255,.07)}.stat b{display:block;font-size:17px}.stat span{font-size:10px;opacity:.8}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px;margin:14px 0;box-shadow:0 5px 17px rgba(17,66,48,.05)}.card h2,.card h3{color:var(--g);margin-top:0}.card p,.card li{line-height:1.65}.head small{font-size:10px;color:var(--g2);font-weight:900;letter-spacing:.09em;text-transform:uppercase}.head h2{font-size:31px;margin:6px 0}.head p{color:var(--muted);line-height:1.6;max-width:850px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.def{background:var(--p);border:1px solid #cde4d9;border-radius:14px;padding:17px;line-height:1.65}.def b{color:var(--g)}
+.value{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}.value b{display:block;color:var(--g);margin:5px 0}.value p{font-size:12px;color:#4e5e56;line-height:1.5}.icon{font-size:23px}.call{padding:13px 15px;border-radius:12px;background:#fff8e8;border:1px solid #ead49d;line-height:1.55}.blue{background:#eef6ff;border-color:#cfe1f5}
+.activity{padding:16px;border:1px solid #d6e6de;background:#fbfdfc;border-radius:15px;margin:12px 0}.activity h3{margin:0 0 7px;color:var(--g)}.activity textarea,.activity input,.activity select{width:100%;border:1px solid #ccd8d2;border-radius:10px;padding:10px;margin-top:8px;background:#fff}.activity textarea{min-height:115px;resize:vertical}.counter{text-align:right;color:var(--muted);font-size:10px}
+.resources{display:flex;gap:7px;flex-wrap:wrap}.res{padding:9px 10px;border:1px solid var(--line);background:#f1f6f3;color:var(--g);border-radius:9px;font-size:11px;font-weight:800;text-decoration:none}
+.case{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#fff;margin:12px 0}.casehead{background:#edf5f1;padding:13px 15px;color:var(--g);font-weight:900}.casebody{padding:15px}.opts{display:grid;gap:7px}.op{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;text-align:left}.op:hover{background:#f4f8f6}.op.sel{border-color:var(--g2);background:#eaf5ef}.fb{display:none;margin-top:9px;padding:10px;border-radius:10px;background:#f3f6f5;font-size:12px;line-height:1.5}
+.quizq{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:9px 0}.quizq h4{margin:0 0 9px;font-size:13px}.choice{display:block;border:1px solid var(--line);padding:8px 9px;border-radius:9px;margin:6px 0}.choice:hover{background:#f7faf8}.result{display:none;padding:16px;background:var(--p);border:1px solid #cde4d9;border-radius:14px;margin-top:12px}.score{font-size:42px;font-weight:900;color:var(--g)}
+.btn{border:0;border-radius:10px;padding:10px 13px;font-weight:850;cursor:pointer}.primary{background:var(--g2);color:#fff}.outline{background:#fff;color:var(--g);border:1px solid var(--line)}.soft{background:var(--p);color:var(--g)}.gold{background:#f2dfaa;color:#5c4818}.danger{background:#fff0ed;color:var(--bad);border:1px solid #f1c7bf}.btn:disabled{opacity:.5;cursor:not-allowed}
+.bottom{display:flex;justify-content:space-between;gap:8px;margin-top:16px}.identity{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.identity label{font-size:11px;font-weight:800;color:var(--muted)}.identity input{width:100%;border:1px solid var(--line);padding:10px;border-radius:9px;margin-top:4px}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.sum{padding:12px;border:1px solid var(--line);border-radius:12px;background:#f8faf9}.sum b{display:block;font-size:21px;color:var(--g)}.sum span{font-size:10px;color:var(--muted)}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(11,42,31,.8);display:flex;align-items:center;justify-content:center;padding:18px}.modalcard{width:min(520px,100%);background:#fff;border-radius:20px;padding:22px}.modalcard h2{margin:0;color:var(--g)}.modalcard p{color:var(--muted);line-height:1.5}.toast{display:none;position:fixed;right:18px;bottom:18px;z-index:100;background:#17231e;color:#fff;padding:11px 14px;border-radius:11px;max-width:360px}
+.submitbox{border:2px solid #cbe2d6;background:#f7fcf9;border-radius:17px;padding:18px}.status{padding:11px;border-radius:10px;background:#f1f4f3;font-size:12px;line-height:1.5}.status.ok{background:#e9f6ef;color:#0f6741}.status.bad{background:#fff0ee;color:#8d3027}
+.refs li{margin:7px 0}.printOnly{display:none}
+
+.superBadge{white-space:nowrap;padding:8px 10px;border-radius:999px;font-size:11px;font-weight:900;background:#e9efec;color:#42564d}
+.superBadge.on{background:#fff0d0;color:#745500}.superBadge.ok{background:#dff4e8;color:#12633f}.superBadge.warn{background:#ffe8e4;color:#94382e}
+.superBox{border:2px solid #dfc778;background:#fff9e9;border-radius:16px;padding:16px;margin:12px 0}.superBox h3{margin:0 0 7px;color:#6b541a}
+.superRules{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.superRule{background:#fff;border:1px solid #ead9a2;border-radius:11px;padding:10px;font-size:11px;line-height:1.45}
+.incidentBar{display:none;position:sticky;top:76px;z-index:25;background:#fff0ed;border:1px solid #edbdb5;color:#8d3027;padding:10px 13px;border-radius:11px;margin-bottom:10px;font-size:12px;font-weight:800}
+.superOverlay{display:none;position:fixed;inset:0;z-index:120;background:rgba(13,34,26,.9);align-items:center;justify-content:center;padding:18px}.superOverlay.show{display:flex}
+.superOverlayCard{width:min(540px,100%);background:#fff;border-radius:20px;padding:23px;text-align:center;box-shadow:0 25px 80px rgba(0,0,0,.35)}.superOverlayCard .warnIcon{font-size:44px}.superOverlayCard h2{color:#8d3027;margin:7px 0}.superOverlayCard p{color:#59655f;line-height:1.55}.incCount{font-size:34px;font-weight:900;color:#8d3027}
+.superLog{max-height:180px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:10px}.superLog div{padding:8px 10px;border-bottom:1px solid var(--line);font-size:11px}.superLog div:last-child{border-bottom:0}
+.teacherBox{display:none;margin-top:14px;text-align:left;background:#fff6f4;border:1px solid #efc6bf;border-radius:12px;padding:12px}.teacherBox label{display:block;font-size:11px;font-weight:900;color:#7d3129}.teacherBox input{width:100%;margin-top:5px;border:1px solid #d9b4ae;border-radius:9px;padding:10px}
+.teacherMsg{font-size:11px;margin-top:7px;color:#7d3129}.lockLabel{display:inline-block;background:#8d3027;color:#fff;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:900}
+@media(max-width:700px){.superRules{grid-template-columns:1fr}.superBadge{display:none}}
+
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;max-height:none}.navtitle,.sidefoot{display:none}.nav{min-width:180px}.grid5{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.topin{flex-wrap:wrap}.brand{min-width:0}.prog{order:3;flex-basis:100%}.chip{display:none}.layout{padding:10px 9px 70px}.hero{padding:24px 19px}.hero h1{font-size:31px}.stats,.grid2,.grid3,.grid5,.summary,.identity{grid-template-columns:1fr}.bottom{position:sticky;bottom:8px;background:rgba(244,247,245,.94);padding:7px;border-radius:12px}}
+@media print{body *{visibility:hidden!important}.printOnly,.printOnly *{visibility:visible!important}.printOnly{display:block!important;position:absolute;left:0;top:0;width:100%;padding:25px;background:#fff}.phead{text-align:center;border-bottom:2px solid #174b39;margin-bottom:15px;padding-bottom:10px}.phead h1{color:#174b39}.ptable{width:100%;border-collapse:collapse}.ptable td,.ptable th{border:1px solid #bbb;padding:7px;font-size:10px}.psmall{font-size:9px;color:#555}}
+</style>
+</head>
+<body>
+<div class="top"><div class="topin">
+  <div class="brand"><div class="psi">Ψ</div><div><b>Ética en la Psicología</b><small>Módulo web · Axiología</small></div></div>
+  <div class="prog"><div class="progmeta"><span>Avance del módulo</span><span id="ptxt">0%</span></div><div class="bar"><div id="pfill" class="fill"></div></div></div>
+  <div class="superBadge" id="supervisionChip">Supervisión: inactiva</div>
+  <div class="chip" id="chip">Estudiante</div>
+</div></div>
+
+<div class="layout">
+<aside class="side">
+ <div class="navtitle">Ruta de aprendizaje</div>
+ <button class="nav active" data-step="0"><span class="dot">1</span>Inicio</button>
+ <button class="nav" data-step="1"><span class="dot">2</span>Concepto de axiología</button>
+ <button class="nav" data-step="2"><span class="dot">3</span>Valores y clasificación</button>
+ <button class="nav" data-step="3"><span class="dot">4</span>Teorías y jerarquía</button>
+ <button class="nav" data-step="4"><span class="dot">5</span>Axiología profesional</button>
+ <button class="nav" data-step="5"><span class="dot">6</span>Actividades Genially</button>
+ <button class="nav" data-step="6"><span class="dot">7</span>Casos éticos</button>
+ <button class="nav" data-step="7"><span class="dot">8</span>Evaluación final</button>
+ <button class="nav" data-step="8"><span class="dot">9</span>Evidencia y entrega</button>
+ <div class="sidefoot">
+  <button class="btn soft" onclick="save(true)">Guardar avance</button>
+  <button class="btn outline" onclick="showIdentity()">Datos del estudiante</button>
+  <button class="btn danger" onclick="resetModule()">Reiniciar</button>
+ </div>
+</aside>
+
+<main class="main">
+<section class="section active" data-sec="0">
+ <div class="hero">
+  <span class="kicker">Módulo interactivo · Ética en la Psicología</span>
+  <h1>Axiología: valores que orientan la práctica psicológica</h1>
+  <p>Comprende qué son los valores, cómo se jerarquizan y por qué resultan indispensables para deliberar ante dilemas de la práctica psicológica.</p>
+  <div class="stats"><div class="stat"><b>90–120 min</b><span>Duración sugerida</span></div><div class="stat"><b>9 etapas</b><span>Ruta secuencial</span></div><div class="stat"><b>3 evidencias</b><span>Actividades reflexivas</span></div><div class="stat"><b>15 reactivos</b><span>Evaluación final</span></div></div>
+ </div>
+ <div class="card"><div class="head"><small>Propósito</small><h2>Del concepto de valor a la decisión profesional</h2><p>Al finalizar, analizarás dilemas de la práctica psicológica identificando valores personales, sociales y profesionales, y argumentando decisiones que protejan dignidad, derechos y bienestar.</p></div>
+ <div class="grid2"><div><h3>Aprenderás a</h3><ul><li>Explicar qué estudia la axiología.</li><li>Clasificar y jerarquizar valores.</li><li>Distinguir valores personales de responsabilidades profesionales.</li><li>Relacionar valores con principios éticos de la Psicología.</li></ul></div>
+ <div><h3>Producto final</h3><p>El sistema integrará tus actividades, casos y evaluación en un <b>reporte PDF de evidencia</b>. Al enviarlo, el documento se almacenará en Google Drive para revisión docente.</p></div></div></div>
+ <div class="call"><b>Importante:</b> captura tus datos antes de iniciar. El avance se conserva localmente en este navegador.</div>
+ <div class="bottom"><span></span><button class="btn primary" onclick="completeNext(0)">Comenzar →</button></div>
+</section>
+
+<section class="section" data-sec="1">
+ <div class="head"><small>Fundamentos</small><h2>¿Qué es la axiología?</h2><p>El material Genially aportado parte de la etimología del término y de la pregunta por aquello que consideramos digno de estima.</p></div>
+ <div class="def"><b>Axiología</b> proviene de <i>axios</i> (digno, valioso, merecedor) y <i>logos</i> (estudio o fundamentación). Es el campo filosófico que analiza los valores, la valoración, sus jerarquías y los conflictos que aparecen cuando diferentes bienes se encuentran en tensión.</div>
+ <div class="grid2"><div class="card"><h3>Preguntas axiológicas</h3><ul><li>¿Qué hace que algo sea valioso?</li><li>¿Los valores dependen del sujeto o poseen validez más allá de preferencias individuales?</li><li>¿Todos tienen la misma importancia?</li><li>¿Qué hacemos cuando dos valores entran en conflicto?</li></ul></div>
+ <div class="card"><h3>Axiología y ética</h3><p>La axiología estudia lo valioso; la ética analiza la conducta, las razones para actuar y los criterios con los que evaluamos nuestras decisiones. En Psicología se encuentran cuando debemos decidir <b>qué bienes, derechos y valores necesitan protección</b>.</p></div></div>
+ <div class="card"><h3>Una precisión sobre el término “valor”</h3><p>El Genially menciona la distinción económica entre <b>valor de uso</b> y <b>valor de cambio</b>, asociada a la tradición de Adam Smith, Ricardo y Marx. En axiología, en cambio, nos interesa principalmente el valor como aquello estimable, preferible, justo, digno o bueno. La misma palabra puede tener sentidos distintos según el campo.</p></div>
+ <div class="bottom"><button class="btn outline" onclick="go(0)">← Anterior</button><button class="btn primary" onclick="completeNext(1)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="2">
+ <div class="head"><small>Clasificación</small><h2>Naturaleza y tipos de valores</h2><p>Los valores funcionan como criterios de preferencia y orientan conductas, decisiones y formas de convivencia.</p></div>
+ <div class="grid3">
+  <div class="value"><div class="icon">⚖️</div><b>Morales</b><p>Justicia, honestidad, responsabilidad, respeto.</p></div>
+  <div class="value"><div class="icon">🤝</div><b>Sociales</b><p>Solidaridad, inclusión, tolerancia, paz.</p></div>
+  <div class="value"><div class="icon">🧠</div><b>Intelectuales</b><p>Verdad, rigor, objetividad y pensamiento crítico.</p></div>
+  <div class="value"><div class="icon">🌿</div><b>Vitales</b><p>Vida, bienestar, salud, cuidado y seguridad.</p></div>
+  <div class="value"><div class="icon">🎨</div><b>Estéticos</b><p>Belleza, armonía, creatividad y expresión.</p></div>
+  <div class="value"><div class="icon">🧭</div><b>Profesionales</b><p>Competencia, confidencialidad, integridad y servicio.</p></div>
+ </div>
+ <div class="card"><h3>Propiedades</h3><div class="grid3"><div><b>Polaridad</b><p>Podemos distinguir valor y contravalor: honestidad ↔ engaño.</p></div><div><b>Jerarquía</b><p>En una situación algunos valores pueden exigir mayor protección.</p></div><div><b>Historicidad</b><p>La expresión y priorización de valores puede transformarse socialmente.</p></div></div></div>
+ <div class="activity"><h3>Microactividad · Del valor a la conducta</h3><p>Escribe una conducta observable que exprese el valor <b>respeto</b> durante una entrevista psicológica.</p><textarea id="respect" maxlength="600" oninput="save();count(this,'cr')"></textarea><div class="counter"><span id="cr">0</span>/600</div></div>
+ <div class="bottom"><button class="btn outline" onclick="go(1)">← Anterior</button><button class="btn primary" onclick="completeNext(2)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="3">
+ <div class="head"><small>Profundización</small><h2>Objetividad, subjetividad y jerarquía</h2><p>Una de las discusiones clásicas pregunta si los valores existen independientemente del sujeto o si dependen de quien valora.</p></div>
+ <div class="grid3"><div class="card"><h3>Objetivismo</h3><p>Defiende que ciertos valores aspiran a una validez que no depende únicamente del gusto individual; la dignidad humana es un ejemplo relevante.</p></div><div class="card"><h3>Subjetivismo</h3><p>Subraya que valorar implica un sujeto situado, con historia, cultura, necesidades y preferencias.</p></div><div class="card"><h3>Perspectiva relacional</h3><p>Considera la interacción entre situación, sujeto y contexto, sin reducir todo a “cada quien decide lo que vale”.</p></div></div>
+ <div class="call blue"><b>En Psicología:</b> el profesional necesita reconocer sus propios valores y sesgos, especialmente cuando atiende decisiones o estilos de vida distintos a los propios.</div>
+ <div class="activity"><h3>Jerarquización reflexiva</h3><p>¿Qué valor consideras que necesita especial protección cuando existe riesgo de daño grave y por qué?</p><textarea id="hierarchy" maxlength="900" oninput="save();count(this,'ch')"></textarea><div class="counter"><span id="ch">0</span>/900</div></div>
+ <div class="bottom"><button class="btn outline" onclick="go(2)">← Anterior</button><button class="btn primary" onclick="completeNext(3)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="4">
+ <div class="head"><small>Axiología profesional</small><h2>Valores y principios en la Psicología</h2><p>Los valores profesionales se concretan en principios y estándares que orientan la buena práctica.</p></div>
+ <div class="grid5">
+  <div class="value"><b>Beneficencia / no maleficencia</b><p>Promover bienestar y prevenir o reducir daño.</p></div>
+  <div class="value"><b>Responsabilidad</b><p>Responder por roles, límites, decisiones y relaciones de confianza.</p></div>
+  <div class="value"><b>Integridad</b><p>Honestidad, precisión y transparencia.</p></div>
+  <div class="value"><b>Justicia</b><p>Reducir sesgos y favorecer acceso y calidad equitativos.</p></div>
+  <div class="value"><b>Dignidad y derechos</b><p>Privacidad, autodeterminación, respeto y diversidad.</p></div>
+ </div>
+ <div class="grid2"><div class="card"><h3>Valores personales</h3><p>Surgen de historia, cultura, familia y convicciones. El profesional debe reconocerlos para evitar imponerlos.</p></div><div class="card"><h3>Valores profesionales</h3><p>Derivan de responsabilidades asumidas por el rol: competencia, confidencialidad, respeto, honestidad y protección de las personas.</p></div></div>
+ <div class="activity"><h3>Actividad · Conflicto de valores</h3><p>Una persona atendida toma una decisión de vida contraria a tus convicciones, sin que exista daño ilegal o riesgo grave. ¿Cómo evitarías imponer tus valores manteniendo una relación profesional responsable?</p><textarea id="conflict" maxlength="1400" oninput="save();count(this,'cc')"></textarea><div class="counter"><span id="cc">0</span>/1400</div></div>
+ <div class="resources"><a class="res" target="_blank" rel="noopener" href="https://www.apa.org/ethics/code">Código de Ética APA ↗</a></div>
+ <div class="bottom"><button class="btn outline" onclick="go(3)">← Anterior</button><button class="btn primary" onclick="completeNext(4)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="5">
+ <div class="head"><small>Materiales base</small><h2>Actividades recuperadas de los Genially</h2><p>Se integran el foro “Se han perdido los valores”, el cuadro sinóptico de axiología y la reflexión sobre la importancia de los valores.</p></div>
+ <div class="card"><h3>Consulta los materiales</h3><div class="resources"><a class="res" target="_blank" href="https://view.genially.com/64e3f44e7a5fe000185a27ba">Genially 1 ↗</a><a class="res" target="_blank" href="https://view.genially.com/64e533857e898e00189b3fce">Desarrollo Axiología ↗</a><a class="res" target="_blank" href="https://view.genially.com/64e537b58cde210019ca7656">Genially 3 ↗</a></div></div>
+ <div class="activity"><h3>Actividad 1 · Foro “¿Se han perdido los valores?”</h3><p>¿Es correcto afirmar que los valores “se pierden”, o sería más preciso decir que cambian sus formas de expresión, prioridades y contextos? Fundamenta con un ejemplo.</p><textarea id="forum" maxlength="1800" oninput="save();count(this,'cf')"></textarea><div class="counter"><span id="cf">0</span>/1800</div></div>
+ <div class="activity"><h3>Actividad 2 · Cuadro sinóptico</h3><p>Resume las tres ramas principales.</p><input id="syn1" placeholder="1. Concepto y objeto de la axiología" oninput="save()"><input id="syn2" placeholder="2. Tipos y propiedades de los valores" oninput="save()"><input id="syn3" placeholder="3. Aplicación a la Psicología" oninput="save()"></div>
+ <div class="activity"><h3>Actividad 3 · Importancia de los valores</h3><select id="pvalue" onchange="save()"><option value="">Selecciona un valor profesional</option><option>Dignidad y respeto</option><option>Integridad</option><option>Responsabilidad</option><option>Justicia</option><option>Confidencialidad</option><option>Competencia profesional</option></select><p>Explica qué consecuencias tendría vulnerarlo de manera sistemática en la práctica psicológica.</p><textarea id="importance" maxlength="1400" oninput="save();count(this,'ci')"></textarea><div class="counter"><span id="ci">0</span>/1400</div></div>
+ <div class="bottom"><button class="btn outline" onclick="go(4)">← Anterior</button><button class="btn primary" onclick="completeNext(5)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="6">
+ <div class="head"><small>Aplicación</small><h2>Casos de Ética en la Psicología</h2><p>No basta con nombrar valores: hay que utilizarlos para deliberar.</p></div>
+ <div id="cases"></div>
+ <div class="activity"><h3>Argumentación final de casos</h3><p>Elige uno de los casos anteriores e identifica: 1) valores en conflicto; 2) riesgos; 3) decisión que propones; 4) justificación.</p><textarea id="caseReason" maxlength="1800" oninput="save();count(this,'cca')"></textarea><div class="counter"><span id="cca">0</span>/1800</div></div>
+ <div class="bottom"><button class="btn outline" onclick="go(5)">← Anterior</button><button class="btn primary" onclick="completeNext(6)">Continuar →</button></div>
+</section>
+
+<section class="section" data-sec="7">
+ <div class="head"><small>Evaluación supervisada</small><h2>Evaluación final</h2><p>15 reactivos de opción múltiple. La supervisión inicia únicamente cuando pulses el botón de inicio.</p></div>
+ <div id="incidentBar" class="incidentBar">⚠ Incidencias registradas: <span id="incidentBarCount">0</span>. Esta información aparecerá en la evidencia.</div>
+ <div id="supervisionGate" class="superBox">
+   <h3>Modo supervisado</h3>
+   <p>Los contenidos y enlaces de estudio anteriores se trabajan con normalidad. La supervisión se aplica solo a la evaluación final.</p>
+   <div class="superRules">
+     <div class="superRule"><b>1.ª incidencia</b><br>Se muestra una advertencia y se registra el evento.</div>
+     <div class="superRule"><b>2.ª incidencia</b><br>La evaluación se bloquea inmediatamente.</div>
+     <div class="superRule"><b>Desbloqueo</b><br>Solo un docente puede continuarla mediante un código validado por Apps Script.</div>
+   </div>
+   <p style="font-size:11px;color:#76642d">Se registran cambios de pestaña, pérdida de foco, salida de pantalla completa y recarga durante la evaluación. Un navegador no puede ofrecer supervisión invulnerable, pero sí registrar estas incidencias.</p>
+   <button id="startSupervisionBtn" class="btn gold" onclick="startSupervision()">Iniciar evaluación supervisada</button>
+ </div>
+ <div id="quizArea" style="display:none">
+   <div id="quiz"></div>
+   <button class="btn primary" onclick="gradeQuiz()">Calificar evaluación</button>
+   <div id="qresult" class="result"><div id="score" class="score">0%</div><div id="scoreText"></div></div>
+   <div class="card"><h3>Registro de supervisión</h3><div id="supervisionSummary">Sin incidencias.</div><div id="supervisionLog" class="superLog"></div></div>
+ </div>
+ <div class="bottom"><button class="btn outline" onclick="go(6)">← Anterior</button><button class="btn primary" id="toFinal" disabled onclick="completeNext(7)">Continuar a evidencia →</button></div>
+</section>
+
+<section class="section" data-sec="8">
+ <div class="head"><small>Cierre</small><h2>Reporte de evidencia y entrega</h2><p>Revisa tus datos. Puedes generar una copia local para imprimir y, posteriormente, enviar la evidencia oficial al Google Drive del docente.</p></div>
+ <div class="card"><h3>Datos del estudiante</h3><div id="studentSummary"></div><button class="btn outline" onclick="showIdentity()">Editar datos</button></div>
+ <div class="card"><h3>Resumen del módulo</h3><div class="summary"><div class="sum"><b id="sProg">0%</b><span>Progreso</span></div><div class="sum"><b id="sScore">—</b><span>Evaluación</span></div><div class="sum"><b id="sActs">0/3</b><span>Actividades Genially</span></div><div class="sum"><b id="sCases">0/3</b><span>Casos respondidos</span></div></div><div id="finalSupervision" class="status" style="margin-top:10px">Supervisión: evaluación aún no iniciada.</div></div>
+ <div class="submitbox"><h3>Entrega oficial</h3><p>Al pulsar <b>Enviar evidencia</b>, el backend generará un PDF institucional con tus actividades y evaluación, lo almacenará en Google Drive y registrará un folio.</p>
+  <div id="backendStatus" class="status">Backend pendiente de configuración o evidencia aún no enviada.</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:11px"><button class="btn gold" onclick="printReport()">Generar copia PDF local</button><button id="submitBtn" class="btn primary" onclick="submitEvidence()">Enviar evidencia a Google Drive</button></div>
+ </div>
+ <div class="card"><h3>Referencias y recursos</h3><ul class="refs"><li>Materiales Genially proporcionados para el módulo.</li><li>American Psychological Association. <i>Ethical Principles of Psychologists and Code of Conduct</i>.</li><li>Lecturas y materiales del curso de Ética en la Psicología.</li></ul></div>
+ <div class="bottom"><button class="btn outline" onclick="go(7)">← Anterior</button><span></span></div>
+</section>
+</main>
+</div>
+
+<div id="identityModal" class="modal">
+ <div class="modalcard"><h2>Datos del estudiante</h2><p>Estos datos aparecerán en el reporte de evidencia.</p>
+  <div class="identity">
+   <label>Nombre completo<input id="stName" autocomplete="name"></label>
+   <label>Matrícula / cuenta<input id="stId"></label>
+   <label>Grupo<input id="stGroup"></label>
+   <label>Correo<input id="stEmail" type="email" autocomplete="email"></label>
+  </div>
+  <label style="display:block;margin-top:10px;font-size:11px;font-weight:800;color:var(--muted)">Clave del módulo<input id="accessCode" type="password" style="width:100%;border:1px solid var(--line);padding:10px;border-radius:9px;margin-top:4px" placeholder="Proporcionada por el docente"></label>
+  <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px"><button class="btn primary" onclick="saveIdentity()">Guardar y continuar</button></div>
+ </div>
+</div>
+
+<div id="supervisionOverlay" class="superOverlay">
+ <div class="superOverlayCard">
+   <div class="warnIcon">⚠️</div>
+   <h2 id="supervisionOverlayTitle">Advertencia de supervisión</h2>
+   <p id="supervisionOverlayText">Se detectó una salida de la evaluación.</p>
+   <div class="incCount"><span id="overlayIncidentCount">1</span></div>
+   <p>incidencia(s) acumulada(s)</p>
+   <div id="warningActions"><button class="btn primary" onclick="acknowledgeWarning()">Entendido, volver a la evaluación</button></div>
+   <div id="teacherUnlockBox" class="teacherBox">
+     <span class="lockLabel">EVALUACIÓN BLOQUEADA</span>
+     <p>Solicita al docente que introduzca su código de desbloqueo.</p>
+     <label>Código docente<input id="teacherUnlockCode" type="password" autocomplete="off" placeholder="Código docente"></label>
+     <div id="teacherUnlockMsg" class="teacherMsg"></div>
+     <button id="unlockBtn" class="btn primary" style="width:100%;margin-top:9px" onclick="submitTeacherUnlock()">Desbloquear evaluación</button>
+   </div>
+ </div>
+</div>
+
+<div id="toast" class="toast"></div>
+<iframe id="backendFrame" name="backendFrame" style="display:none"></iframe>
+<form id="backendForm" method="POST" target="backendFrame" style="display:none"><input type="hidden" name="action" value="submit"><input type="hidden" name="payload" id="payloadField"></form>
+<form id="unlockForm" method="POST" target="backendFrame" style="display:none">
+  <input type="hidden" name="action" value="unlock">
+  <input type="hidden" name="student_id" id="unlockStudentId">
+  <input type="hidden" name="teacher_code" id="unlockTeacherCode">
+</form>
+<div id="printReport" class="printOnly"></div>
+<script src="config.js"></script>
+<script>
+const QUESTIONS = [{"q": "¿Qué estudia principalmente la axiología?", "opts": ["La medición de la conducta", "Los valores y los problemas relacionados con lo valioso", "La estructura del sistema nervioso", "La validez de las pruebas psicométricas"], "answer": 1, "fb": "La axiología es el campo filosófico dedicado al estudio de los valores."}, {"q": "La raíz griega axios se relaciona con:", "opts": ["Digno o valioso", "Conducta", "Norma jurídica", "Diagnóstico"], "answer": 0, "fb": "Axios remite a lo digno, valioso o estimable."}, {"q": "¿Qué opción distingue mejor axiología y ética?", "opts": ["Son exactamente lo mismo", "La axiología estudia valores y la ética analiza la acción y sus criterios de corrección", "La ética estudia precios y la axiología normas jurídicas", "La axiología solo estudia valores económicos"], "answer": 1, "fb": "Se relacionan, pero no son idénticas: valor y acción moral son focos distintos."}, {"q": "¿Cuál es un ejemplo de valor profesional en Psicología?", "opts": ["Popularidad", "Confidencialidad", "Competitividad comercial", "Obediencia ciega"], "answer": 1, "fb": "La confidencialidad protege privacidad y confianza dentro de la relación profesional."}, {"q": "La polaridad de los valores significa que:", "opts": ["Todo valor tiene un precio", "Pueden reconocerse valores y contravalores", "Los valores son idénticos en toda cultura", "No pueden entrar en conflicto"], "answer": 1, "fb": "Ejemplo: honestidad frente a engaño."}, {"q": "Jerarquizar valores en un dilema profesional implica:", "opts": ["Usar siempre una lista rígida", "Decidir arbitrariamente", "Argumentar qué valor requiere mayor protección según el contexto", "Elegir el valor personal del psicólogo"], "answer": 2, "fb": "La prioridad debe justificarse considerando derechos, daño, vulnerabilidad y alternativas."}, {"q": "Ante valores personales distintos a los de una persona usuaria, el psicólogo debe:", "opts": ["Imponer sus convicciones", "Evitar toda conversación", "Reconocer sus sesgos y evitar imponerlos", "Suspender automáticamente el servicio"], "answer": 2, "fb": "La autorreflexión y el respeto a la autonomía son claves para no imponer valores."}, {"q": "¿Qué principio enfatiza buscar beneficio y evitar daño?", "opts": ["Justicia", "Beneficencia y no maleficencia", "Integridad", "Valor de cambio"], "answer": 1, "fb": "La beneficencia y la no maleficencia orientan a promover bienestar y reducir daño."}, {"q": "La integridad profesional se relaciona especialmente con:", "opts": ["Honestidad, precisión y transparencia", "Cobrar más", "Evitar supervisión", "Mantener cualquier secreto sin excepciones"], "answer": 0, "fb": "La integridad exige honestidad y precisión en el trabajo profesional."}, {"q": "¿Cuál situación muestra una tensión axiológica real?", "opts": ["Elegir el color del consultorio", "Confidencialidad frente a un riesgo grave e inminente", "Comprar papelería", "Ordenar archivos alfabéticamente"], "answer": 1, "fb": "Los dilemas aparecen cuando dos bienes o valores relevantes pueden entrar en tensión."}, {"q": "La justicia en Psicología exige:", "opts": ["Dar exactamente el mismo trato sin considerar necesidades", "Evitar sesgos y procurar acceso y calidad equitativos", "Favorecer a personas conocidas", "Usar pruebas sin considerar población"], "answer": 1, "fb": "Justicia implica equidad, precaución ante sesgos y acceso a beneficios de la Psicología."}, {"q": "¿Por qué conviene distinguir valor moral de valor económico?", "opts": ["Porque valor siempre significa dinero", "Porque la palabra valor tiene sentidos diferentes según el campo", "Porque la economía no usa el término valor", "Porque la axiología solo estudia precios"], "answer": 1, "fb": "El Genially menciona valor de uso y cambio; en axiología interesa lo estimable, digno o preferible."}, {"q": "¿Qué significa que los valores tengan historicidad?", "opts": ["Que desaparecen al envejecer", "Que sus expresiones y prioridades pueden transformarse en contextos históricos", "Que solo existen valores antiguos", "Que no pueden cuestionarse"], "answer": 1, "fb": "Las sociedades pueden modificar cómo expresan y priorizan valores."}, {"q": "En una decisión ética profesional, el primer paso axiológico útil es:", "opts": ["Aplicar un castigo", "Identificar qué valores, bienes y derechos están en juego", "Consultar redes sociales", "Elegir lo más fácil"], "answer": 1, "fb": "Nombrar los valores en tensión permite analizar el dilema con mayor precisión."}, {"q": "Una buena decisión ética se caracteriza por:", "opts": ["Coincidir siempre con la opinión personal", "Estar fundamentada, considerar consecuencias, derechos y alternativas", "Evitar documentar razones", "Ignorar el contexto"], "answer": 1, "fb": "La deliberación ética exige fundamentación y consideración del contexto, derechos y posibles daños."}];
+const CASES = [
+ {title:"Caso 1 · Confidencialidad y riesgo", text:"Durante una sesión una persona adulta comparte información privada y después describe un plan específico e inmediato para causar un daño grave. ¿Qué análisis es más adecuado?", opts:["La confidencialidad nunca admite límites.","Se deben identificar confidencialidad, protección de la vida, riesgo y obligaciones aplicables antes de decidir.","Debe contarse toda la información a familiares sin evaluación.","La decisión depende solo de los valores personales del psicólogo."], best:1, fb:"Existe una tensión entre confidencialidad y prevención del daño. La respuesta ética requiere evaluar riesgo, contexto, normas aplicables y revelar solo lo necesario cuando corresponda."},
+ {title:"Caso 2 · Valores personales del profesional", text:"Una persona solicita acompañamiento sobre una decisión vital que contradice las convicciones personales del psicólogo. No existe riesgo grave. ¿Qué opción es más consistente con la ética profesional?", opts:["Persuadirla para que adopte los valores del psicólogo.","Explorar su propio sistema de valores, evitar imposiciones y mantener límites profesionales.","Terminar de inmediato sin explicación.","Mostrar desaprobación para mantener autenticidad."], best:1, fb:"El reconocimiento de sesgos y la protección de la autonomía reducen el riesgo de imponer valores personales."},
+ {title:"Caso 3 · Justicia y evaluación", text:"Una prueba psicológica fue validada en una población muy distinta a la persona evaluada y existen dudas sobre su pertinencia cultural. ¿Qué valor/principio debe pesar especialmente?", opts:["Justicia, competencia y respeto a diferencias individuales y culturales.","Lealtad a la marca de la prueba.","Rapidez del proceso por encima de la validez.","Preferencia personal del evaluador."], best:0, fb:"La justicia y la competencia exigen considerar sesgos, límites del instrumento y pertinencia para la población evaluada."}
+];
+const KEY="axiologia_etica_psicologia_v1";
+let state={step:0,done:[],identity:{name:"",id:"",group:"",email:"",accessCode:""},fields:{},cases:{},quiz:{answers:{},score:null},supervision:{active:false,startedAt:null,endedAt:null,incidents:[],status:"NO_INICIADA",lastIncidentAt:0,locked:false,unlockCount:0,hadLock:false},submitted:null};
+function el(id){return document.getElementById(id)}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)state=Object.assign(state,s)}catch(e){};state.supervision=Object.assign({active:false,startedAt:null,endedAt:null,incidents:[],status:"NO_INICIADA",lastIncidentAt:0,locked:false,unlockCount:0,hadLock:false},state.supervision||{});hydrate();renderQuiz();renderCases();updateUI();if(state.supervision.active){showQuizArea(true);setTimeout(()=>recordIncident("RECARGA_DURANTE_EVALUACION","Se recargó la página durante la evaluación supervisada."),300)}if(!state.identity.name)el("identityModal").style.display="flex";else el("identityModal").style.display="none"}
+function save(showMsg=false){collect();localStorage.setItem(KEY,JSON.stringify(state));updateUI();if(showMsg)toast("Avance guardado en este navegador.")}
+function collect(){["respect","hierarchy","conflict","forum","syn1","syn2","syn3","pvalue","importance","caseReason"].forEach(id=>{if(el(id))state.fields[id]=el(id).value})}
+function hydrate(){Object.entries(state.fields||{}).forEach(([id,v])=>{if(el(id))el(id).value=v||""});el("stName").value=state.identity.name||"";el("stId").value=state.identity.id||"";el("stGroup").value=state.identity.group||"";el("stEmail").value=state.identity.email||"";el("accessCode").value=state.identity.accessCode||"";["respect","hierarchy","conflict","forum","importance","caseReason"].forEach(id=>{if(el(id)){const m={respect:"cr",hierarchy:"ch",conflict:"cc",forum:"cf",importance:"ci",caseReason:"cca"};count(el(id),m[id])}})}
+function showIdentity(){hydrate();el("identityModal").style.display="flex"}
+function saveIdentity(){const d={name:el("stName").value.trim(),id:el("stId").value.trim(),group:el("stGroup").value.trim(),email:el("stEmail").value.trim(),accessCode:el("accessCode").value};if(!d.name||!d.id||!d.group||!d.accessCode){toast("Completa nombre, matrícula, grupo y clave del módulo.",true);return}state.identity=d;save();el("identityModal").style.display="none";toast("Datos registrados.")}
+function go(n){if(state.supervision&&state.supervision.active&&n!==7){recordIncident("NAVEGACION_INTERNA","Se intentó salir de la evaluación desde la navegación del módulo.");n=7}state.step=n;document.querySelectorAll(".section").forEach((x,i)=>x.classList.toggle("active",i===n));document.querySelectorAll(".nav").forEach((x,i)=>x.classList.toggle("active",i===n));if(n===7&&state.supervision&&state.supervision.active)showQuizArea(true);window.scrollTo({top:0,behavior:"smooth"});save()}
+function completeNext(n){if(!state.done.includes(n))state.done.push(n);save();go(Math.min(8,n+1))}
+document.querySelectorAll(".nav").forEach((b,i)=>b.onclick=()=>go(i));
+function updateUI(){const pct=Math.round((new Set(state.done).size/9)*100);el("pfill").style.width=pct+"%";el("ptxt").textContent=pct+"%";el("chip").textContent=state.identity.name||"Estudiante";document.querySelectorAll(".nav").forEach((b,i)=>b.classList.toggle("done",state.done.includes(i)));if(el("studentSummary"))el("studentSummary").innerHTML=state.identity.name?`<b>${esc(state.identity.name)}</b><br>Matrícula: ${esc(state.identity.id)} · Grupo: ${esc(state.identity.group)}<br>${esc(state.identity.email||"Sin correo")}`:"Datos pendientes";if(el("sProg"))el("sProg").textContent=pct+"%";if(el("sScore"))el("sScore").textContent=state.quiz.score===null?"—":state.quiz.score+"%";if(el("sActs"))el("sActs").textContent=activityCount()+"/3";if(el("sCases"))el("sCases").textContent=Object.keys(state.cases||{}).length+"/3";renderSupervisionUI();if(state.submitted){el("backendStatus").className="status ok";el("backendStatus").innerHTML=`Evidencia registrada correctamente.<br><b>Folio: ${esc(state.submitted.folio)}</b><br>PDF almacenado en Google Drive.`}}
+function activityCount(){let n=0;if((state.fields.forum||"").trim().length>=80)n++;if((state.fields.syn1||"").trim()&&(state.fields.syn2||"").trim()&&(state.fields.syn3||"").trim())n++;if((state.fields.pvalue||"")&&(state.fields.importance||"").trim().length>=60)n++;return n}
+function count(x,id){if(el(id))el(id).textContent=x.value.length}
+function renderCases(){el("cases").innerHTML=CASES.map((c,i)=>`<div class="case"><div class="casehead">${c.title}</div><div class="casebody"><p>${c.text}</p><div class="opts">${c.opts.map((o,j)=>`<button class="op ${state.cases[i]===j?"sel":""}" onclick="answerCase(${i},${j},this)">${String.fromCharCode(65+j)}. ${o}</button>`).join("")}</div><div id="cfb${i}" class="fb"></div></div></div>`).join("");Object.keys(state.cases||{}).forEach(i=>showCaseFb(Number(i)))}
+function answerCase(i,j){state.cases[i]=j;save();renderCases();showCaseFb(i)}
+function showCaseFb(i){const f=el("cfb"+i);if(!f)return;f.style.display="block";const ok=state.cases[i]===CASES[i].best;f.innerHTML=`<b>${ok?"Adecuado":"Revisa tu elección"}.</b> ${CASES[i].fb}`}
+function renderQuiz(){el("quiz").innerHTML=QUESTIONS.map((q,i)=>`<div class="quizq"><h4>${i+1}. ${q.q}</h4>${q.opts.map((o,j)=>`<label class="choice"><input type="radio" name="q${i}" value="${j}" ${String(state.quiz.answers[i])===String(j)?"checked":""} onchange="state.quiz.answers[${i}]=${j};save()"> ${String.fromCharCode(65+j)}. ${o}</label>`).join("")}<div id="qfb${i}" class="fb"></div></div>`).join("");if(state.quiz.score!==null)showQuizFeedback()}
+function gradeQuiz(){if(!state.supervision||!state.supervision.active){toast("Primero inicia la evaluación supervisada.",true);return}if(state.supervision.locked){toast("La evaluación está bloqueada. Requiere desbloqueo docente.",true);return}if(Object.keys(state.quiz.answers).length<QUESTIONS.length){toast("Responde los 15 reactivos antes de calificar.",true);return}let correct=0;QUESTIONS.forEach((q,i)=>{if(Number(state.quiz.answers[i])===q.answer)correct++});state.quiz.score=Math.round(correct/QUESTIONS.length*100);endSupervision();if(!state.done.includes(7))state.done.push(7);save();showQuizFeedback();el("toFinal").disabled=false}
+function showQuizFeedback(){el("qresult").style.display="block";el("score").textContent=state.quiz.score+"%";el("scoreText").textContent=state.quiz.score>=80?"Desempeño satisfactorio. Revisa la retroalimentación de cada reactivo.":"Revisa los reactivos y la retroalimentación antes de entregar.";QUESTIONS.forEach((q,i)=>{const f=el("qfb"+i);if(!f)return;f.style.display="block";const ok=Number(state.quiz.answers[i])===q.answer;f.innerHTML=`<b>${ok?"Correcto":"Respuesta a revisar"}.</b> ${q.fb}`})}
+function validateEvidence(){collect();if(!state.identity.name||!state.identity.id||!state.identity.group||!state.identity.accessCode)return"Faltan datos del estudiante o clave del módulo.";if(state.quiz.score===null)return"Primero debes calificar la evaluación final.";if(state.supervision&&state.supervision.active)return"La evaluación supervisada todavía está activa.";if(state.supervision&&state.supervision.locked)return"La evaluación permanece bloqueada.";if(activityCount()<3)return"Completa las tres actividades derivadas de los Genially.";if(Object.keys(state.cases||{}).length<3)return"Responde los tres casos éticos.";if((state.fields.caseReason||"").trim().length<80)return"Amplía tu argumentación final de casos.";return""}
+function payload(){collect();const pct=Math.round((new Set(state.done).size/9)*100);return{version:(window.APP_CONFIG&&APP_CONFIG.MODULE_VERSION)||"AXIOLOGIA-1.0",course:(window.APP_CONFIG&&APP_CONFIG.COURSE_TITLE)||"Ética en la Psicología · Axiología",student:state.identity,progress:pct,score:state.quiz.score,activities:{respect:state.fields.respect||"",hierarchy:state.fields.hierarchy||"",conflict:state.fields.conflict||"",forum:state.fields.forum||"",synoptic:[state.fields.syn1||"",state.fields.syn2||"",state.fields.syn3||""],professionalValue:state.fields.pvalue||"",importance:state.fields.importance||""},cases:{answers:state.cases,reasoning:state.fields.caseReason||""},quiz:state.quiz.answers,supervision:{startedAt:state.supervision.startedAt,endedAt:state.supervision.endedAt,status:state.supervision.status,incidents:state.supervision.incidents||[],incidentCount:(state.supervision.incidents||[]).length,unlockCount:state.supervision.unlockCount||0,hadLock:!!state.supervision.hadLock}}}
+function submitEvidence(){const problem=validateEvidence();if(problem){toast(problem,true);return}const url=(window.APP_CONFIG&&APP_CONFIG.BACKEND_URL)||"";if(!url||url.includes("PASTE_APPS_SCRIPT")){el("backendStatus").className="status bad";el("backendStatus").textContent="El docente debe configurar BACKEND_URL en config.js antes de publicar en GitHub.";return}el("submitBtn").disabled=true;el("backendStatus").className="status";el("backendStatus").textContent="Generando PDF y guardando evidencia en Google Drive…";el("backendForm").action=url;el("payloadField").value=JSON.stringify(payload());el("backendForm").submit();setTimeout(()=>{el("submitBtn").disabled=false},15000)}
+window.addEventListener("message",e=>{
+  const d=e.data;
+  if(!d||!d.type)return;
+  if(d.type==="AXIOLOGIA_UNLOCK_RESULT"){handleUnlockResult(d);return}
+  if(d.type!=="AXIOLOGIA_SUBMIT_RESULT")return;
+  el("submitBtn").disabled=false;
+  if(d.ok){
+    state.submitted={folio:d.folio,pdfName:d.pdfName||""};
+    if(!state.done.includes(8))state.done.push(8);
+    save();
+    el("backendStatus").className="status ok";
+    el("backendStatus").innerHTML=`Evidencia enviada correctamente.<br><b>Folio: ${esc(d.folio)}</b><br>El PDF quedó almacenado en Google Drive.`;
+    toast("Evidencia registrada correctamente.")
+  }else{
+    el("backendStatus").className="status bad";
+    el("backendStatus").textContent=d.error||"No fue posible registrar la evidencia.";
+    toast(d.error||"Error al enviar.",true)
+  }
+})
+function printReport(){const p=payload();const qrows=QUESTIONS.map((q,i)=>`<tr><td>${i+1}</td><td>${esc(q.q)}</td><td>${String.fromCharCode(65+Number(state.quiz.answers[i]??0))}</td><td>${Number(state.quiz.answers[i])===q.answer?"Correcta":"Revisar"}</td></tr>`).join("");el("printReport").innerHTML=`<div class="phead"><h1>Ética en la Psicología</h1><b>Módulo de Axiología · Reporte de evidencia</b></div><table class="ptable"><tr><th>Estudiante</th><td>${esc(p.student.name)}</td><th>Matrícula</th><td>${esc(p.student.id)}</td></tr><tr><th>Grupo</th><td>${esc(p.student.group)}</td><th>Calificación</th><td>${p.score}%</td></tr></table><h3>Foro: ¿Se han perdido los valores?</h3><p>${esc(p.activities.forum)}</p><h3>Cuadro sinóptico</h3><ol>${p.activities.synoptic.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><h3>Valor profesional: ${esc(p.activities.professionalValue)}</h3><p>${esc(p.activities.importance)}</p><h3>Argumentación de caso</h3><p>${esc(p.cases.reasoning)}</p><h3>Evaluación final</h3><table class="ptable"><tr><th>#</th><th>Reactivo</th><th>Respuesta</th><th>Resultado</th></tr>${qrows}</table><h3>Supervisión</h3><p>Estado: ${esc(p.supervision.status)} · Incidencias: ${p.supervision.incidentCount} · Desbloqueos docentes: ${p.supervision.unlockCount}</p><p class="psmall">Copia local generada desde el módulo web. La evidencia oficial es la registrada en Google Drive mediante el sistema.</p>`;window.print()}
+
+function supervisionCfg(){return (window.APP_CONFIG&&APP_CONFIG.SUPERVISION)||{ENABLED:true,REQUIRE_FULLSCREEN:true,WARNING_AT:1,LOCK_AT:2}}
+function isoNow(){return new Date().toISOString()}
+function showQuizArea(show){if(el("quizArea"))el("quizArea").style.display=show?"block":"none";if(el("supervisionGate"))el("supervisionGate").style.display=show?"none":"block"}
+async function startSupervision(){
+  if(state.quiz.score!==null){showQuizArea(true);return}
+  state.supervision.active=true;
+  state.supervision.startedAt=state.supervision.startedAt||isoNow();
+  state.supervision.endedAt=null;
+  state.supervision.status=(state.supervision.incidents||[]).length?"CON_INCIDENCIAS":"ACTIVA";
+  state.supervision.locked=false;
+  showQuizArea(true);
+  save();
+  const cfg=supervisionCfg();
+  if(cfg.REQUIRE_FULLSCREEN&&document.documentElement.requestFullscreen){
+    try{await document.documentElement.requestFullscreen()}catch(e){toast("El navegador no permitió pantalla completa. La evaluación continuará con registro de pestañas y foco.",true)}
+  }
+  renderSupervisionUI();
+}
+function endSupervision(){
+  state.supervision.active=false;
+  state.supervision.endedAt=isoNow();
+  state.supervision.locked=false;
+  const n=(state.supervision.incidents||[]).length;
+  state.supervision.status=n===0?"SIN_INCIDENCIAS":(n===1?"CON_ADVERTENCIA":"REVISION_REQUERIDA");
+  if(document.fullscreenElement&&document.exitFullscreen){document.exitFullscreen().catch(()=>{})}
+  save();
+}
+function recordIncident(type,detail){
+  if(!state.supervision||!state.supervision.active)return;
+  const now=Date.now();
+  if(now-(state.supervision.lastIncidentAt||0)<1400)return;
+  state.supervision.lastIncidentAt=now;
+  const incident={type:type,detail:detail||"",time:isoNow()};
+  state.supervision.incidents=(state.supervision.incidents||[]);
+  state.supervision.incidents.push(incident);
+  const n=state.supervision.incidents.length;
+  state.supervision.status="CON_INCIDENCIAS";
+  const cfg=supervisionCfg();
+  if(n>=Number(cfg.LOCK_AT||2)){
+    state.supervision.locked=true;
+    state.supervision.hadLock=true;
+    state.supervision.status="BLOQUEADA";
+  }
+  save();
+  showIncidentOverlay();
+}
+function showIncidentOverlay(){
+  const n=(state.supervision.incidents||[]).length;
+  if(!n)return;
+  const last=state.supervision.incidents[n-1];
+  el("overlayIncidentCount").textContent=n;
+  el("supervisionOverlayText").textContent=(last&&last.detail)||"Se detectó una salida de la evaluación.";
+  const locked=!!state.supervision.locked;
+  el("supervisionOverlayTitle").textContent=locked?"Evaluación bloqueada":"Advertencia de supervisión";
+  el("warningActions").style.display=locked?"none":"block";
+  el("teacherUnlockBox").style.display=locked?"block":"none";
+  if(locked){el("teacherUnlockMsg").textContent="Solo el código docente puede desbloquear esta evaluación.";el("teacherUnlockCode").value=""}
+  el("supervisionOverlay").classList.add("show");
+  renderSupervisionUI();
+}
+function acknowledgeWarning(){
+  if(state.supervision.locked){showIncidentOverlay();return}
+  el("supervisionOverlay").classList.remove("show");
+  returnToSupervisedExam();
+}
+async function returnToSupervisedExam(){
+  el("supervisionOverlay").classList.remove("show");
+  go(7);
+  if(supervisionCfg().REQUIRE_FULLSCREEN&&document.documentElement.requestFullscreen&&!document.fullscreenElement){
+    try{await document.documentElement.requestFullscreen()}catch(e){}
+  }
+}
+function submitTeacherUnlock(){
+  const code=(el("teacherUnlockCode").value||"").trim();
+  if(!code){el("teacherUnlockMsg").textContent="Captura el código docente.";return}
+  const url=(window.APP_CONFIG&&APP_CONFIG.BACKEND_URL)||"";
+  if(!url||url.includes("PASTE_APPS_SCRIPT")){
+    el("teacherUnlockMsg").textContent="El backend todavía no está configurado.";
+    return;
+  }
+  el("unlockBtn").disabled=true;
+  el("teacherUnlockMsg").textContent="Validando código docente…";
+  el("unlockForm").action=url;
+  el("unlockStudentId").value=state.identity.id||"";
+  el("unlockTeacherCode").value=code;
+  el("unlockForm").submit();
+}
+function handleUnlockResult(d){
+  el("unlockBtn").disabled=false;
+  if(!d.ok){
+    el("teacherUnlockMsg").textContent=d.error||"Código docente incorrecto.";
+    return;
+  }
+  state.supervision.locked=false;
+  state.supervision.unlockCount=(state.supervision.unlockCount||0)+1;
+  state.supervision.status="DESBLOQUEADA_DOCENTE";
+  save();
+  el("teacherUnlockMsg").textContent="Desbloqueo autorizado.";
+  setTimeout(()=>returnToSupervisedExam(),400);
+}
+function renderSupervisionUI(){
+  const s=state.supervision||{};
+  const n=(s.incidents||[]).length;
+  const chip=el("supervisionChip");
+  if(chip){
+    chip.className="superBadge";
+    if(s.locked){chip.classList.add("warn");chip.textContent="Supervisión: BLOQUEADA"}
+    else if(s.active&&n){chip.classList.add("warn");chip.textContent="Supervisión: "+n+" incidencia(s)"}
+    else if(s.active){chip.classList.add("on");chip.textContent="Supervisión: ACTIVA"}
+    else if(s.endedAt){chip.classList.add(n?"warn":"ok");chip.textContent=n?"Supervisión: "+n+" incidencia(s)":"Supervisión: sin incidencias"}
+    else chip.textContent="Supervisión: inactiva";
+  }
+  if(el("incidentBar")){el("incidentBar").style.display=n?"block":"none";el("incidentBarCount").textContent=n}
+  if(el("supervisionSummary")){
+    el("supervisionSummary").innerHTML=`Estado: <b>${esc(s.status||"NO_INICIADA")}</b> · Incidencias: <b>${n}</b> · Desbloqueos docentes: <b>${s.unlockCount||0}</b>`;
+  }
+  if(el("supervisionLog")){
+    el("supervisionLog").innerHTML=n?(s.incidents||[]).map((x,i)=>`<div><b>${i+1}. ${esc(x.type)}</b><br>${esc(new Date(x.time).toLocaleString("es-MX"))} · ${esc(x.detail||"")}</div>`).join(""):'<div>Sin incidencias.</div>';
+  }
+  if(el("finalSupervision")){
+    if(!s.startedAt)el("finalSupervision").textContent="Supervisión: evaluación aún no iniciada.";
+    else el("finalSupervision").innerHTML=`Supervisión: <b>${esc(s.status||"")}</b> · Incidencias: <b>${n}</b> · Desbloqueos docentes: <b>${s.unlockCount||0}</b>`;
+  }
+}
+document.addEventListener("visibilitychange",()=>{
+  if(state.supervision&&state.supervision.active&&document.hidden){
+    recordIncident("CAMBIO_DE_PESTANA","La pestaña de la evaluación dejó de estar visible.")
+  }
+});
+window.addEventListener("blur",()=>{
+  if(state.supervision&&state.supervision.active&&!document.hidden){
+    recordIncident("PERDIDA_DE_FOCO","La ventana de evaluación perdió el foco.")
+  }
+});
+document.addEventListener("fullscreenchange",()=>{
+  const cfg=supervisionCfg();
+  if(state.supervision&&state.supervision.active&&cfg.REQUIRE_FULLSCREEN&&document.documentElement.requestFullscreen&&!document.fullscreenElement){
+    recordIncident("SALIDA_DE_PANTALLA_COMPLETA","Se abandonó la pantalla completa durante la evaluación.")
+  }
+});
+
+function resetModule(){if(!confirm("¿Reiniciar todo el módulo y borrar el avance local?"))return;localStorage.removeItem(KEY);location.reload()}
+function toast(msg,bad=false){const t=el("toast");t.textContent=msg;t.style.background=bad?"#8b3128":"#17231e";t.style.display="block";setTimeout(()=>t.style.display="none",3500)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
+load();
+if(state.quiz.score!==null)el("toFinal").disabled=false;
+</script>
+</body>
+</html>
